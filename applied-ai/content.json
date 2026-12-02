@@ -1,0 +1,66 @@
+{
+  "profile": {
+    "name": "Aditya Puntambekar",
+    "role": "Generative AI & NLP engineer",
+    "bio": "I build systems that find evidence in financial filings, perceive streets in 3D, and learn across hospitals while keeping patient records local.",
+    "location": "Pune, India",
+    "github": "https://github.com/Adityapuntambekar",
+    "linkedin": "https://www.linkedin.com/in/aditya-puntambekar-60a779322/",
+    "email": "aditya23703@gmail.com",
+    "resume": "aditya-resume.pdf"
+  },
+  "projects": [
+    {
+      "id": "finrag",
+      "title": "FinRAG",
+      "summary": "Financial filings, with the evidence attached.",
+      "category": "Retrieval",
+      "repo": "https://github.com/Adityapuntambekar/FinRAG",
+      "details": "FinRAG searches Apple and Microsoft SEC filings with BM25 and dense embeddings, then reranks passages with a cross-encoder. A LangGraph loop checks the evidence and can retrieve again before forming a cited answer.",
+      "featured": true,
+      "archived": false
+    },
+    {
+      "id": "helix",
+      "title": "HELIX",
+      "summary": "Clearing a path for emergency vehicles.",
+      "category": "Mobility",
+      "repo": "https://github.com/Adityapuntambekar/helix-v2x-simulator",
+      "details": "A vehicle-to-infrastructure simulator combines a five-state Extended Kalman Filter with geofenced signal preemption. A mock roadside unit exchanges vehicle and signal requests before a planned hardware port.",
+      "featured": false,
+      "archived": false
+    },
+    {
+      "id": "avrlm",
+      "title": "AVRLM",
+      "summary": "Reading a street in a cloud of points.",
+      "category": "Perception",
+      "repo": "https://github.com/Adityapuntambekar/avrlm_dekstop_app",
+      "details": "An ongoing spiking neural network project for radar–LiDAR fusion. SemanticKITTI driving sequences and synthetic sensors support development of a real-time point-cloud viewer.",
+      "featured": false,
+      "archived": false
+    },
+    {
+      "id": "fedrare",
+      "title": "FedRare",
+      "summary": "Training across hospitals while keeping records local.",
+      "category": "Privacy",
+      "repo": "https://github.com/Adityapuntambekar/fedrare-privacy-preserving-fl",
+      "details": "Four simulated hospitals train local models on the UCI Cirrhosis dataset. A custom Flower strategy aggregates CKKS-encrypted updates using TenSEAL. The experiment compares encrypted and plaintext aggregation.",
+      "featured": false,
+      "archived": false
+    }
+  ],
+  "research": [
+    {
+      "title": "Emergency response at connected intersections",
+      "summary": "Presented at ICCUBEA 2026. HELIX brings intelligent transportation systems and real-time biotelemetry into an emergency-response framework.",
+      "url": "https://github.com/Adityapuntambekar/helix-v2x-simulator"
+    },
+    {
+      "title": "Listening at the edge",
+      "summary": "Ongoing research into event-driven acoustic sensing with spiking neural networks, from chainsaw detection to industrial machine monitoring.",
+      "url": ""
+    }
+  ]
+}
